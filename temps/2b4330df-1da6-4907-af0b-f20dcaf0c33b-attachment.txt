@@ -1,0 +1,4 @@
+INFO     root:test_demo3.py:26 湖人
+WARNING  root:test_demo3.py:27 太阳
+ERROR    root:test_demo3.py:28 雄鹿
+CRITICAL root:test_demo3.py:29 热火
